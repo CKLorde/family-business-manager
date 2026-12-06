@@ -1,0 +1,6 @@
+{
+  "name": "Family Business Manager",
+  "description": "Manage all your family businesses in one place: Boarding House, Wi-Fi, and Piso Net.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
